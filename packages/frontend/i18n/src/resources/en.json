@@ -589,7 +589,7 @@
   "com.affine.history.empty-prompt.title": "Empty",
   "com.affine.history.restore-current-version": "Restore current version",
   "com.affine.history.version-history": "Version history",
-  "com.affine.history.view-history-version": "View history version",
+  "com.affine.history.view-history-version": "View version history",
   "com.affine.import-template.dialog.createDocToNewWorkspace": "Create into a New Workspace",
   "com.affine.import-template.dialog.createDocToWorkspace": "Create doc to \"{{workspace}}\"",
   "com.affine.import-template.dialog.createDocWithTemplate": "Create doc with \"{{templateName}}\" template",
